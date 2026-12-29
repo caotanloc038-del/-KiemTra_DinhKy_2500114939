@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">VLSC Live Text Scanner</string>
+    <string name="btn_pause">Tạm dừng</string>
+    <string name="btn_resume">Tiếp tục</string>
+    <string name="btn_copy">Sao chép</string>
+    <string name="btn_clear">Xóa danh sách</string>
+    <string name="status_scanning">Đang quét văn bản thời gian thực...</string>
+    <string name="status_paused">Đã tạm dừng nhận diện văn bản</string>
+    <string name="status_permission_denied">Quyền truy cập camera bị từ chối. Vui lòng cấp quyền để sử dụng ứng dụng.</string>
+    <string name="status_camera_error">Lỗi khởi tạo camera trên thiết bị.</string>
+    <string name="status_item_count">Đã quét: %1$d dòng văn bản</string>
+    <string name="toast_copied">Đã sao chép nội dung vào bộ nhớ tạm</string>
+    <string name="toast_empty_copy">Không có nội dung để sao chép</string>
+    <string name="empty_list_hint">Hướng camera vào văn bản để quét tự động</string>
+</resources>
