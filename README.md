@@ -1,6 +1,7 @@
 # BÀI KIỂM TRA ĐỊNH KỲ - VLSC Live Text Scanner
 
 - **Tên dự án:** `KiemTra_DinhKy_2500114939`
+- **Tên dự án:** `Cao Tấn Lộc`
 - **Mã số sinh viên (MSSV):** `2500114939`
 - **Tên ứng dụng:** VLSC Live Text Scanner (Trích xuất văn bản thời gian thực bằng CameraX + Google ML Kit OCR)
 - **Tuyên bố minh bạch AI:** Xem chi tiết tại [ai-disclosure.md](ai-disclosure.md)
